@@ -1,0 +1,35 @@
+{
+  "name": "@micro-frontend/bridge-sdk",
+  "version": "1.0.0",
+  "description": "Bridge SDK for communication between React Native and WebView apps",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.esm.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "peerDependencies": {
+    "react": ">=17.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "typescript": "^5.3.0"
+  },
+  "keywords": [
+    "bridge",
+    "react-native",
+    "webview",
+    "micro-frontend"
+  ],
+  "license": "MIT"
+}

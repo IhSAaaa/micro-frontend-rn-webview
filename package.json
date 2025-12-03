@@ -1,0 +1,36 @@
+{
+  "name": "micro-frontend-rn-webview",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Micro-frontend architecture with 18 ReactJS apps bridged to React Native via WebView",
+  "scripts": {
+    "dev:crm": "pnpm --filter @micro-frontend/app-crm dev",
+    "dev:hrm": "pnpm --filter @micro-frontend/app-hrm dev",
+    "dev:pos": "pnpm --filter @micro-frontend/app-pos dev",
+    "build:crm": "pnpm --filter @micro-frontend/app-crm build",
+    "build:hrm": "pnpm --filter @micro-frontend/app-hrm build",
+    "build:pos": "pnpm --filter @micro-frontend/app-pos build",
+    "build:packages": "pnpm --filter './packages/*' build",
+    "build:web-apps": "pnpm --filter './apps/web/*' build",
+    "build:all": "pnpm build:packages && pnpm build:web-apps",
+    "mobile:start": "pnpm --filter @micro-frontend/mobile start",
+    "mobile:android": "pnpm --filter @micro-frontend/mobile android",
+    "mobile:ios": "pnpm --filter @micro-frontend/mobile ios",
+    "clean": "pnpm -r exec rm -rf node_modules dist .turbo",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "keywords": [
+    "micro-frontend",
+    "react-native",
+    "webview",
+    "monorepo",
+    "bridge"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@8.15.0"
+}
