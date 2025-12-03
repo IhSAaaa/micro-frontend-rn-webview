@@ -46,7 +46,7 @@ export const stateSyncBridge = {
    */
   async getAllStates(): Promise<Record<string, AppState>> {
     const bridge = getBridge();
-    return bridge.send<void, Record<string, AppState>>('stateSync', 'getAllStates', undefined as unknown as void);
+    return bridge.send<undefined, Record<string, AppState>>('stateSync', 'getAllStates');
   },
 
   /**

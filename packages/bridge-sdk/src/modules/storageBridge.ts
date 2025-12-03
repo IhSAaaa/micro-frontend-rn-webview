@@ -40,7 +40,7 @@ export const storageBridge = {
    */
   async clear(): Promise<void> {
     const bridge = getBridge();
-    return bridge.send<void, void>('storage', 'clear', undefined as unknown as void);
+    return bridge.send<undefined, void>('storage', 'clear');
   },
 
   /**
@@ -48,7 +48,7 @@ export const storageBridge = {
    */
   async getAllKeys(): Promise<string[]> {
     const bridge = getBridge();
-    return bridge.send<void, string[]>('storage', 'getAllKeys', undefined as unknown as void);
+    return bridge.send<undefined, string[]>('storage', 'getAllKeys');
   },
 
   /**

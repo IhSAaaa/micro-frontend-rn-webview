@@ -167,14 +167,14 @@ class BridgeClient {
   async send<T = unknown, R = unknown>(
     module: BridgeModule,
     action: string,
-    payload: T
+    payload?: T
   ): Promise<R> {
-    const message: BridgeMessage<T> = {
+    const message: BridgeMessage<T | undefined> = {
       id: generateId(),
       type: 'request',
       module,
       action,
-      payload,
+      payload: payload ?? undefined,
       timestamp: Date.now(),
       version: this.config.version,
     };

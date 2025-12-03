@@ -31,7 +31,7 @@ export const navigationBridge = {
    */
   async goBack(): Promise<void> {
     const bridge = getBridge();
-    return bridge.send<void, void>('navigation', 'goBack', undefined as unknown as void);
+    return bridge.send<undefined, void>('navigation', 'goBack');
   },
 
   /**
@@ -39,7 +39,7 @@ export const navigationBridge = {
    */
   async goHome(): Promise<void> {
     const bridge = getBridge();
-    return bridge.send<void, void>('navigation', 'goHome', undefined as unknown as void);
+    return bridge.send<undefined, void>('navigation', 'goHome');
   },
 
   /**
@@ -47,7 +47,7 @@ export const navigationBridge = {
    */
   async getCurrentAppId(): Promise<string> {
     const bridge = getBridge();
-    return bridge.send<void, string>('navigation', 'getCurrentAppId', undefined as unknown as void);
+    return bridge.send<undefined, string>('navigation', 'getCurrentAppId');
   },
 
   /**
@@ -55,7 +55,7 @@ export const navigationBridge = {
    */
   async getHistory(): Promise<NavigationEvent[]> {
     const bridge = getBridge();
-    return bridge.send<void, NavigationEvent[]>('navigation', 'getHistory', undefined as unknown as void);
+    return bridge.send<undefined, NavigationEvent[]>('navigation', 'getHistory');
   },
 
   /**
@@ -63,7 +63,7 @@ export const navigationBridge = {
    */
   async canGoBack(): Promise<boolean> {
     const bridge = getBridge();
-    return bridge.send<void, boolean>('navigation', 'canGoBack', undefined as unknown as void);
+    return bridge.send<undefined, boolean>('navigation', 'canGoBack');
   },
 
   /**
@@ -93,7 +93,7 @@ export const navigationBridge = {
    */
   async closeModal(): Promise<void> {
     const bridge = getBridge();
-    return bridge.send<void, void>('navigation', 'closeModal', undefined as unknown as void);
+    return bridge.send<undefined, void>('navigation', 'closeModal');
   },
 
   /**

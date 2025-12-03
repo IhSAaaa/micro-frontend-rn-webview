@@ -15,7 +15,7 @@ export const authBridge = {
    */
   async getAuthState(): Promise<AuthState> {
     const bridge = getBridge();
-    return bridge.send<void, AuthState>('auth', 'getState', undefined as unknown as void);
+    return bridge.send<undefined, AuthState>('auth', 'getState');
   },
 
   /**
@@ -31,7 +31,7 @@ export const authBridge = {
    */
   async logout(): Promise<void> {
     const bridge = getBridge();
-    return bridge.send<void, void>('auth', 'logout', undefined as unknown as void);
+    return bridge.send<undefined, void>('auth', 'logout');
   },
 
   /**
@@ -39,7 +39,7 @@ export const authBridge = {
    */
   async refreshToken(): Promise<{ token: string; expiresAt: number }> {
     const bridge = getBridge();
-    return bridge.send('auth', 'refreshToken', undefined);
+    return bridge.send<undefined, { token: string; expiresAt: number }>('auth', 'refreshToken');
   },
 
   /**
@@ -47,7 +47,7 @@ export const authBridge = {
    */
   async getUser(): Promise<User | null> {
     const bridge = getBridge();
-    return bridge.send<void, User | null>('auth', 'getUser', undefined as unknown as void);
+    return bridge.send<undefined, User | null>('auth', 'getUser');
   },
 
   /**

@@ -15,7 +15,7 @@ export const deviceBridge = {
    */
   async getDeviceInfo(): Promise<DeviceInfo> {
     const bridge = getBridge();
-    return bridge.send<void, DeviceInfo>('device', 'getInfo', undefined as unknown as void);
+    return bridge.send<undefined, DeviceInfo>('device', 'getInfo');
   },
 
   /**
@@ -23,7 +23,7 @@ export const deviceBridge = {
    */
   async getCapabilities(): Promise<DeviceCapabilities> {
     const bridge = getBridge();
-    return bridge.send<void, DeviceCapabilities>('device', 'getCapabilities', undefined as unknown as void);
+    return bridge.send<undefined, DeviceCapabilities>('device', 'getCapabilities');
   },
 
   /**
@@ -31,7 +31,7 @@ export const deviceBridge = {
    */
   async hasBiometrics(): Promise<boolean> {
     const bridge = getBridge();
-    return bridge.send<void, boolean>('device', 'hasBiometrics', undefined as unknown as void);
+    return bridge.send<undefined, boolean>('device', 'hasBiometrics');
   },
 
   /**
@@ -67,10 +67,9 @@ export const deviceBridge = {
    */
   async getCurrentLocation(): Promise<{ latitude: number; longitude: number; accuracy: number }> {
     const bridge = getBridge();
-    return bridge.send<void, { latitude: number; longitude: number; accuracy: number }>(
+    return bridge.send<undefined, { latitude: number; longitude: number; accuracy: number }>(
       'device',
-      'getCurrentLocation',
-      undefined as unknown as void
+      'getCurrentLocation'
     );
   },
 
@@ -87,10 +86,9 @@ export const deviceBridge = {
    */
   async getNetworkState(): Promise<{ isConnected: boolean; type: string }> {
     const bridge = getBridge();
-    return bridge.send<void, { isConnected: boolean; type: string }>(
+    return bridge.send<undefined, { isConnected: boolean; type: string }>(
       'device',
-      'getNetworkState',
-      undefined as unknown as void
+      'getNetworkState'
     );
   },
 
@@ -123,7 +121,7 @@ export const deviceBridge = {
    */
   async readFromClipboard(): Promise<string> {
     const bridge = getBridge();
-    return bridge.send<void, string>('device', 'readFromClipboard', undefined as unknown as void);
+    return bridge.send<undefined, string>('device', 'readFromClipboard');
   },
 
   /**
@@ -151,7 +149,7 @@ export const deviceBridge = {
    */
   async getBadgeCount(): Promise<number> {
     const bridge = getBridge();
-    return bridge.send<void, number>('device', 'getBadgeCount', undefined as unknown as void);
+    return bridge.send<undefined, number>('device', 'getBadgeCount');
   },
 
   /**
